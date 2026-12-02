@@ -7,7 +7,7 @@ title: Summer dates
     <table class='dates'>
       <!--<tr><td><i>Closed</i></td><td><i>Winter season until Melbourne Cup Day</i></td></tr>-->
       <tr><td><a href='https://www.trybooking.com/au/event/1666872/tickets?sessionId=6820619'>December working bee</a></td><td>11th Dec - 13th Dec</td></tr>
-      <tr><td>Summer week 🥳</td><td>TBC</td></tr>
+      <tr><td><a href='https://www.trybooking.com/DSDCB'>Summer week 🥳</a></td><td>3rd Jan - 9th Jan</td></tr>
       <tr><td><a href='https://www.trybooking.com/au/event/1666910/tickets?sessionId=6820712'>Australia Day working bee</a></td><td>22nd Jan - 26th Jan</td></tr>
       <tr><td><a href='https://www.trybooking.com/au/event/1666922/tickets?sessionId=6820771'>Rover service weekend</a></td><td>5th Feb - 8th Feb</td></tr>
       <tr><td><a href='https://www.trybooking.com/au/event/1666925/tickets?sessionId=6820777'>Labour Day working bee</a></td><td>5th Mar - 8th Mar</td></tr>
